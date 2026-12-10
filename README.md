@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="media/banner.jpg" alt="NetTrap, cover image: the name as a neon sign" width="100%">
+</p>
+
 # NetTrap
 
 NetTrap is a desktop honeypot monitor built with PyQt6. It runs fake SSH and HTTP services, stores activity in SQLite and JSONL, and provides a GUI for live monitoring, session analysis, analytics, map visualization, settings, and export.
@@ -20,6 +24,16 @@ Platform note: NetTrap is primarily intended and tested for Windows desktop use 
 
 ## Screenshots
 <img width="1395" height="928" alt="1" src="https://github.com/user-attachments/assets/bbee9e5a-f5b9-4f74-9537-9b3e8baf148d" />
+
+<p align="center">
+  <img src="media/01-live-map.png" alt="NetTrap’s live map: a world map with markers where the connections come from" width="49%">
+  <img src="media/02-dashboard.png" alt="The dashboard: key figures, a live event feed and the most used credentials" width="49%">
+</p>
+
+<p align="center">
+  <img src="media/03-sessions-ai-panel.png" alt="A session with the AI analysis: threat level and a recommendation" width="49%">
+  <img src="media/04-analytics-7d.png" alt="Analytics over seven days: connections over time, services, attacking addresses and credentials" width="49%">
+</p>
 
 
 ## GeoIP Database (`GeoLite2-City.mmdb`)
