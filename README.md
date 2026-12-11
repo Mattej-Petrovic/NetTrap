@@ -124,4 +124,8 @@ Without real exposure, you will mostly see local or lab-generated traffic.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Copyright (c) 2025 Mattej Petrovic. All rights reserved.
+
+The source is public for viewing, educational review, and portfolio demonstration
+only. Use, modification, distribution, republication, and deployment are prohibited
+without explicit written permission. See [LICENSE](LICENSE).
